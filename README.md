@@ -52,3 +52,6 @@
 </div>
 
 ###
+
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31ps7s2xrafsprpkr7jdcdgrbqya&theme=spotify&count=1&width=340&radius=13&footer=wave)
+
