@@ -27,7 +27,7 @@
 
 ###
 
-<p align="left">Hi, I'm Gabriella 👋<br>I'm a Junior QA Engineer from São Paulo, Brazil.<br><br>🌱 Currently learning TypeScript and Playwright.<br>🧶 In my free time, I enjoy crocheting (I know, I have an old soul lol) and exploring new skills.</p>
+<p align="left">Hi, I'm Gabriella 👋<br>I'm a Junior QA Engineer from São Paulo, Brazil.<br><br>🌱 Currently learning TypeScript and Playwright.<br>
 
 ###
 
